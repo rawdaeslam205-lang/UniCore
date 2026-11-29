@@ -1,64 +1,41 @@
-# UniCore - Your Personalized University Schedule
+# UNICORE Full Stack (Student Project)
 
-Website for Egyptian universities, starting with Benha University - 
-Faculty of Computers and Artificial Intelligence.
+This project keeps the original HTML/CSS/JavaScript pages and adds a Python Flask backend with a SQLite database.
 
-Each student sees only HIS OWN schedule - by University, Faculty, Year, Group, Section.
+## Requirements
+- Python 3.9+
+- VS Code (optional)
 
-## Problem
+## Run it
+1. Extract this folder.
+2. Open the project folder in VS Code.
+3. Open a terminal in the project folder.
+4. Install Flask: `python -m pip install -r backend/requirements.txt`
+5. Start the server: `python backend/app.py`
+6. Open `http://127.0.0.1:5000` in your browser. Do not open the HTML files directly or use Live Server for this full-stack version.
 
-Students get confused by the general schedule.
-Wrong hall, missed changes, and hard to find their own classes.
+The database file is created automatically at `database/unicore.db` the first time the app starts.
 
-## Solution
+## Included backend features
+- Signup with server-side validation and hashed passwords
+- Login using stored accounts
+- Logout and session
+- Student profile endpoint
+- Schedule endpoint
+- Campus directory endpoint with search/category filtering
+- Announcements endpoint with search/category filtering
 
-UniCore shows a personalized schedule with:
-Subject, Doctor / TA, Time, Place, Type (Lecture / Section / Lab)
+## Demo content note
+Schedule, campus places, and announcements are sample content. Update them to match the real faculty information before presenting the project.
 
-## Features - 5 Pages
+## API routes
+- `GET /api/health`
+- `POST /api/signup`
+- `POST /api/login`
+- `POST /api/logout`
+- `GET /api/me`
+- `GET /api/schedule?day=Monday`
+- `GET /api/guide?q=library&category=study`
+- `GET /api/announcements?q=exam&category=academic`
 
-1. Landing / Selection Page
-   Choose University, Faculty, Year, Group, Section -> Show My Schedule
-
-2. Personal Schedule Page
-   Your full week schedule + Filter: Today / Full Week
-
-3. Search for Doctor / TA Page
-   Search by professor name or subject
-
-4. Faculty Guide Page
-   Halls, Classrooms, Labs - Building, Floor, Map
-
-5. Exams & Announcements Page
-   Exam Schedule + Announcements like "Lecture Moved"
-   + AI Assistant - Ask about your schedule
-
-## Tech Stack
-
-- Frontend: React + HTML + CSS
-- Backend: Ready-made service (Firebase / Supabase) - Not built from scratch
-- AI Assistant: Ready-made AI API - Not built from scratch
-- Hosting: Vercel / Netlify
-
-## Colors
-
-- Blue #1E5BFF
-- White #FFFFFF
-- Purple #7C3AED
-
-## Team
-
-Team Leader: Rawda Eslam Mohamed
-Members:
-- Mariem Nasser Ebrahim
-- Rawan Ahmed Abdelhamed
-- Bassant Hamdy Abdelhalim
-- Khaled Reda Mohamed
-
-All members: Frontend - React Track
-
-## How To Run The Project
-
-`bash
-npm install
-npm run dev
+This is a learning/demo project. Before deployment, use a private secret key, add CSRF protection, configure HTTPS, and apply stricter authorization rules.
