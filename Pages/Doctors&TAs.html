@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNICORE | Doctors & TAs</title>
+  <link rel="icon" type="image/jpeg" href="../assets/icons/logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/global.css">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+ <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="home.html" class="logo">
+            <img src="../assets/icons/logo.jpg" alt="UNICORE Logo">
+            <span>UNICORE</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="schedule.html">My Schedule</a></li>
+            <li><a href="college-guide.html">College Guide</a></li>
+            <li><a href="Doctors&TAs.html"  class="active"><b>Doctors & TAs</b></a></li>
+            <li><a href="exams.html">Exams & Announcements</a></li>
+        </ul>
+
+      <div class="navbar-user-section">
+
+    <div class="user-profile">
+        <div class="avatar" id="studentAvatar">S</div>
+        <span id="navbarStudentName">Student</span>
+    </div>
+
+    <button class="logout-btn" onclick="logout()">
+        Log Out
+    </button>
+
+</div>
+
+    </nav>
+
+
+    <main class="container">
+
+    <section class="section page">
+
+        <!-- SEARCH CARD -->
+        <div class="doctors-card">
+
+            <h1 class="page-title">Doctors &amp; TAs</h1>
+
+            <p class="page-subtitle">
+                Search for any doctor or teaching assistant by name, department, or course
+            </p>
+
+            <div class="filters">
+
+                <input
+                    id="search"
+                    type="text"
+                    placeholder="Search by name or course..."
+                >
+
+                <select id="role">
+                    <option value="all">All Roles</option>
+                    <option value="Doctor">Doctor</option>
+                    <option value="TA">TA</option>
+                </select>
+
+                <select id="department">
+                    <option value="all">All Departments</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- RESULTS -->
+        <p id="count" class="count"></p>
+
+        <div id="list" class="list"></div>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 UNICORE. All rights reserved.</p>
+        <p>Your university life, organized.</p>
+    </footer>
+
+    <script type="module" src="../JS/script.js"></script>
+<script type="module" src="../JS/user-profile.js"></script>
+</body>
+</html>

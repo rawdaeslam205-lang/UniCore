@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exams & Announcements | UNICORE</title>
+
+    <link rel="icon" type="image/jpeg" href="../assets/icons/logo.jpg">
+    <link rel="stylesheet" href="../CSS/global.css">
+    <link rel="stylesheet" href="../CSS/exams.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="Home.html" class="logo">
+            <img src="../assets/icons/logo.jpg" alt="UNICORE Logo">
+            <span>UNICORE</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="schedule.html">My Schedule</a></li>
+            <li><a href="college-guide.html">College Guide</a></li>
+            <li><a href="Doctors&TAs.html">Doctors & TAs</a></li>
+            <li><a href="exams.html" class="active">Exams & Announcements</a></li>
+        </ul>
+
+        <div class="nav-profile">
+            <div class="profile-avatar" id="studentAvatar">S</div>
+            <span class="profile-name" id="navbarStudentName">Student</span>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">Log Out</button>
+
+    </nav>
+
+
+    <!-- MAIN PAGE -->
+<main class="page-container">
+
+    <!-- STANDALONE TITLE BOX -->
+    <header class="page-intro">
+
+        <div class="title-box">
+            <h1>Exams & Announcements</h1>
+
+            <p>
+                Stay updated with your examination schedule
+                and the latest academic announcements.
+            </p>
+        </div>
+
+    </header>
+
+
+    <!-- EXAMINATIONS AND ANNOUNCEMENTS CONTAINER -->
+    <section class="content-card">
+
+        <!-- EXAMINATION SECTION -->
+        <section class="exam-section">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="section-label">ACADEMIC SCHEDULE</span>
+                    <h2>Examination Schedule</h2>
+                    <p>Find all your upcoming examinations in one place.</p>
+                </div>
+
+                <span class="total-count" id="examCount">0 Exams</span>
+            </div>
+
+            <div class="filter-area">
+
+                <input
+                    type="search"
+                    id="examSearch"
+                    placeholder="Search by course name or code..."
+                >
+
+                <div class="filter-buttons" id="examFilters">
+
+                    <button class="filter-btn active" data-filter="All">
+                        All Exams
+                    </button>
+
+                    <button class="filter-btn" data-filter="Midterm">
+                        Midterm
+                    </button>
+
+                    <button class="filter-btn" data-filter="Final">
+                        Final
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p class="results-count" id="examResults">
+                Loading examinations...
+            </p>
+
+            <div class="exam-grid" id="examGrid">
+                <p class="loading-message">
+                    Loading examination schedule...
+                </p>
+            </div>
+
+        </section>
+
+
+        <div class="section-divider"></div>
+
+
+        <!-- ANNOUNCEMENTS SECTION -->
+        <section class="announcements-section">
+
+            <div class="panel-heading">
+
+                <div id="announcements">
+                    <span class="section-label">LATEST UPDATES</span>
+                    <h2>University Announcements</h2>
+                    <p>Important news, notices, and academic updates.</p>
+                </div>
+
+                <span class="total-count" id="announcementCount">
+                    0 Updates
+                </span>
+
+            </div>
+
+            <div class="announcement-feature" id="featuredAnnouncement">
+                <p class="loading-message">
+                    Loading latest announcement...
+                </p>
+            </div>
+
+            <div class="announcement-heading">
+                <h3>More Announcements</h3>
+            </div>
+
+            <div class="announcement-grid" id="announcementGrid">
+                <p class="loading-message">
+                    Loading announcements...
+                </p>
+            </div>
+
+        </section>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER -->
+    <footer class="page-footer">
+        <p>© 2026 UNICORE. All rights reserved.</p>
+        <p>Your university life, organized.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="../JS/exams.js"></script>
+    <script type="module" src="../JS/user-profile.js"></script>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const navLinks = document.getElementById("navLinks");
+
+        menuBtn.addEventListener("click", function () {
+            navLinks.classList.toggle("open");
+        });
+    </script>
+
+</body>
+</html>

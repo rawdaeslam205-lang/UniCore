@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F4F7FB;
+    color: #243B53;
+}
+
+.staff-signup-page {
+    min-height: 100vh;
+    padding: 25px 7%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    color: #173F70;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo-icon img {
+    width: 50px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.staff-signup-container {
+    max-width: 1050px;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    box-shadow: 0 5px 25px rgba(20, 50, 80, 0.08);
+}
+
+.staff-image {
+    position: relative;
+    min-height: 650px;
+}
+
+.staff-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 35px;
+    left: 25px;
+    color: white;
+}
+
+.image-caption span {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.image-caption h3 {
+    margin-top: 10px;
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+.staff-form {
+    padding: 40px;
+}
+
+.welcome-label {
+    color: #3976B9;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.staff-form h1 {
+    margin-top: 10px;
+    font-size: 27px;
+    color: #173F70;
+}
+
+.description {
+    margin: 10px 0 25px;
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #DCE4EE;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+    background: white;
+    color: #34495E;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #3976B9;
+}
+
+.password-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #DCE4EE;
+    border-radius: 7px;
+    padding-right: 12px;
+}
+
+.password-box input {
+    border: none;
+}
+
+.password-box input:focus {
+    border: none;
+}
+
+.toggle-password {
+    border: none;
+    background: none;
+    color: #3976B9;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.terms {
+    margin: 20px 0;
+    font-size: 12px;
+    color: #718096;
+}
+
+.terms label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.staff-signup-button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #173F70;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.staff-signup-button:hover {
+    background: #24558A;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 12px;
+    color: #718096;
+}
+
+.login-link a {
+    color: #24558A;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.divider {
+    height: 1px;
+    background: #E7EDF4;
+    margin: 25px 0 15px;
+}
+
+.footer-text {
+    text-align: center;
+    color: #A0AEC0;
+    font-size: 11px;
+}
+
+@media (max-width: 768px) {
+
+    .staff-signup-page {
+        padding: 20px 5%;
+    }
+
+    .staff-signup-container {
+        grid-template-columns: 1fr;
+    }
+
+    .staff-image {
+        min-height: 220px;
+    }
+
+    .staff-form {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Schedule | UNICORE</title>
+
+    <link rel="icon" type="image/jpeg" href="../assets/icons/logo.jpg">
+    <link rel="stylesheet" href="../CSS/global.css">
+    <link rel="stylesheet" href="../CSS/schedule.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="home.html" class="logo">
+            <img src="../assets/icons/logo.jpg" alt="UNICORE Logo">
+            <span>UNICORE</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="schedule.html" class="active">My Schedule</a></li>
+            <li><a href="college-guide.html">College Guide</a></li>
+            <li><a href="Doctors&TAs.html">Doctors & TAs</a></li>
+            <li><a href="exams.html">Exams & Announcements</a></li>
+
+        </ul>
+
+        <div class="user-profile">
+            <div class="avatar" id="studentAvatar">S</div>
+            <span id="navbarStudentName">Student</span>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">Log Out</button>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="schedule-container">
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="schedule-intro">
+
+            <h1>My Schedule</h1>
+
+            <p>
+                Your weekly classes, all in one place.
+                Stay organized and keep track of your academic week.
+            </p>
+
+            <div class="today-badge" id="today-badge"></div>
+
+        </section>
+
+
+        <!-- SCHEDULE CONTENT -->
+        <section class="schedule-panel">
+
+            <!-- SECTION HEADING -->
+            <div class="panel-heading">
+
+                <div>
+                    <span class="section-label">YOUR ACADEMIC WEEK</span>
+                    <h2>Weekly Overview</h2>
+                    <p>View your classes and manage your weekly schedule.</p>
+                </div>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <section class="stats-row" id="stats-row"></section>
+
+
+            <!-- FILTERS -->
+            <section class="filter-section">
+
+                <div class="filter-chips" id="filter-chips"></div>
+
+                <div class="legend">
+
+                    <span class="badge badge-lecture">Lecture</span>
+                    <span class="badge badge-section">Section</span>
+                    <span class="badge badge-lab">Lab</span>
+
+                </div>
+
+            </section>
+
+
+            <!-- WEEK VIEW -->
+            <section id="week-view" class="week-grid"></section>
+
+
+            <!-- SINGLE DAY VIEW -->
+            <section id="day-view" class="day-view hidden"></section>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>© 2026 <strong>UNICORE</strong>. All rights reserved.</p>
+        <p>Your university life, organized.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../JS/api.js"></script>
+    <script src="../JS/schedule-data.js"></script>
+    <script src="../JS/schedule.js"></script>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const navLinks = document.getElementById("navLinks");
+
+        menuBtn.addEventListener("click", function () {
+            navLinks.classList.toggle("open");
+        });
+    </script>
+
+    <script type="module" src="../JS/user-profile.js"></script>
+
+</body>
+</html>

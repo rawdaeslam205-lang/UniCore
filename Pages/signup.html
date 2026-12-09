@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNICORE | Student Sign Up</title>
+    <link rel="icon" type="image/jpeg" href="../assets/icons/logo.jpg">
+    <link rel="stylesheet" href="../CSS/signup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="signup-page">
+
+        <header class="logo">
+
+            <div class="logo-icon">
+                <img src="../assets/icons/logo.jpg" alt="UNICORE Logo" width="50" height="60">
+            </div>
+
+            <span>UNICORE</span>
+
+        </header>
+
+        <section class="signup-container">
+
+            <div class="signup-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=700"
+                    alt="University students">
+
+                <div class="image-caption">
+                    <span>JOIN UNICORE</span>
+                    <h3>Make your university<br>experience better.</h3>
+                </div>
+
+            </div>
+
+            <div class="signup-form">
+
+                <span class="welcome-label">GET STARTED</span>
+
+                <h1>Create your student account</h1>
+
+                <p class="description">
+                    Register as a student to access your university information.
+                </p>
+
+                <form id="signupForm">
+
+                    <div class="form-group">
+
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email">University Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your university email"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="studentID">Student ID</label>
+
+                        <input
+                            type="text"
+                            id="studentID"
+                            placeholder="Enter your student ID"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="faculty">Faculty</label>
+
+                        <select id="faculty" required>
+
+                            <option value="">Select your faculty</option>
+                            <option>Faculty of Computer Science and Artificial Intelligence</option>
+                            <option>Faculty of Engineering</option>
+                            <option>Faculty of Commerce</option>
+                            <option>Faculty of Law</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="academicYear">Academic Year</label>
+
+                        <select id="academicYear" required>
+
+                            <option value="">Select your academic year</option>
+                            <option>First Year</option>
+                            <option>Second Year</option>
+                            <option>Third Year</option>
+                            <option>Fourth Year</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="group">Group / Section</label>
+
+                        <input
+                            type="text"
+                            id="group"
+                            placeholder="Enter your group or section">
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="password">Password</label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Create a password"
+                                minlength="8"
+                                required>
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="password">
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <div class="password-box">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm your password"
+                                required>
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="confirmPassword">
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="terms">
+
+                        <label>
+                            <input type="checkbox" id="terms" required>
+
+                            <span>
+                                I agree to the terms and conditions.
+                            </span>
+                        </label>
+
+                    </div>
+
+                    <button type="submit" class="signup-button">
+                        Create Student Account
+                    </button>
+
+                </form>
+
+                <div class="login-link">
+
+                    Already have an account?
+
+                    <a href="login.html">Login</a>
+
+                </div>
+
+                <div class="divider"></div>
+
+                <p class="footer-text">
+                    © 2026 UNICORE. All rights reserved.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="../JS/signup.js"></script>
+
+</body>
+
+</html>

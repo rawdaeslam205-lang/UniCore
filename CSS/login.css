@@ -1,0 +1,435 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* =========================
+   PAGE
+========================= */
+
+.login-page {
+    min-height: 100vh;
+    padding: 35px 8%;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 50px;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+
+    background-color: #123B70;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 21px;
+    font-weight: bold;
+    color: #123B70;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.login-container {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.login-image {
+    width: 42%;
+    position: relative;
+}
+
+.login-image img {
+    width: 100%;
+    height: 390px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 22px;
+    right: 22px;
+
+    color: white;
+
+    padding: 20px;
+
+    background: rgba(18, 59, 112, 0.75);
+
+    border-radius: 12px;
+    backdrop-filter: blur(5px);
+}
+
+.image-caption span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #C9E2FF;
+}
+
+.image-caption h3 {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.login-form {
+    flex: 1;
+    max-width: 420px;
+}
+
+.welcome-label {
+    color: #2878D0;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.login-form h1 {
+    font-size: 30px;
+    color: #123B70;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 32px;
+}
+
+
+/* =========================
+   INPUTS
+========================= */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 49px;
+
+    padding: 0 15px;
+
+    background-color: white;
+
+    border: 1px solid #DCE6F1;
+    border-radius: 9px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #2878D0;
+
+    box-shadow: 0 0 0 3px rgba(40, 120, 208, 0.1);
+}
+
+.form-group input::placeholder {
+    color: #A0AEC0;
+}
+
+
+/* =========================
+   PASSWORD
+========================= */
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 65px;
+}
+
+.password-box button {
+    position: absolute;
+
+    right: 14px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    border: none;
+    background: none;
+
+    color: #2878D0;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   OPTIONS
+========================= */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 5px 0 25px;
+
+    font-size: 13px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #64748B;
+}
+
+.remember input {
+    accent-color: #123B70;
+}
+
+.forgot-password {
+    text-decoration: none;
+    color: #2878D0;
+}
+
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-button {
+    width: 100%;
+    height: 49px;
+
+    background-color: #123B70;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background-color: #2878D0;
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   SIGNUP
+========================= */
+
+.signup-link {
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #64748B;
+    font-size: 14px;
+}
+
+.signup-link a {
+    color: #2878D0;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    margin-left: 4px;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.divider {
+    width: 100%;
+    height: 1px;
+
+    background-color: #E2E8F0;
+
+    margin-top: 30px;
+}
+
+.footer-text {
+    text-align: center;
+
+    color: #94A3B8;
+
+    font-size: 12px;
+
+    margin-top: 18px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .login-page {
+        padding: 30px 5%;
+    }
+
+    .login-container {
+        gap: 40px;
+    }
+
+    .login-image {
+        width: 40%;
+    }
+
+    .login-image img {
+        height: 340px;
+    }
+
+    .login-form h1 {
+        font-size: 26px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .login-page {
+        padding: 25px 6%;
+    }
+
+    .logo {
+        margin-bottom: 35px;
+    }
+
+    .login-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .login-image {
+        width: 100%;
+    }
+
+    .login-image img {
+        height: 170px;
+    }
+
+    .image-caption {
+        bottom: 12px;
+        left: 12px;
+        right: 12px;
+
+        padding: 13px;
+    }
+
+    .image-caption h3 {
+        font-size: 17px;
+    }
+
+    .login-form {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .login-form h1 {
+        font-size: 27px;
+    }
+
+}
+#accountType {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dfeb;
+    border-radius: 8px;
+    background-color: white;
+    color: #263b55;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+#accountType:focus {
+    border-color: #24558A;
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNICORE | Staff Registration</title>
+
+    <link rel="stylesheet" href="../CSS/staff-signup.css">
+    <link rel="icon" type="image/jpeg" href="../assets/icons/logo.jpg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="staff-signup-page">
+
+        <header class="logo">
+            <div class="logo-icon">
+                <img src="../assets/icons/logo.jpg" alt="UNICORE Logo">
+            </div>
+            <span>UNICORE</span>
+        </header>
+
+        <section class="staff-signup-container">
+
+            <div class="staff-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=700"
+                    alt="University staff">
+
+                <div class="image-caption">
+                    <span>UNICORE STAFF</span>
+                    <h3>Manage university<br>information efficiently.</h3>
+                </div>
+
+            </div>
+
+            <div class="staff-form">
+
+                <span class="welcome-label">STAFF REGISTRATION</span>
+
+                <h1>Create Staff Account</h1>
+
+                <p class="description">
+                    Register your staff information to request access to UNICORE.
+                </p>
+
+                <form id="staffSignupForm">
+
+                    <!-- FULL NAME -->
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            required>
+                    </div>
+
+                    <!-- UNIVERSITY EMAIL -->
+                    <div class="form-group">
+                        <label for="email">University Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your university email"
+                            required>
+                    </div>
+
+                    <!-- STAFF ID -->
+                    <div class="form-group">
+                        <label for="staffID">Staff ID</label>
+                        <input
+                            type="text"
+                            id="staffID"
+                            placeholder="Enter your staff ID"
+                            required>
+                    </div>
+
+                    <!-- DEPARTMENT -->
+                    <div class="form-group">
+                        <label for="department">Department</label>
+
+                        <select id="department" required>
+                            <option value="">Select department</option>
+                            <option>Student Affairs</option>
+                            <option>Academic Affairs</option>
+                            <option>Administration</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <!-- POSITION -->
+                    <div class="form-group">
+                        <label for="position">Position</label>
+
+                        <select id="position" required>
+                            <option value="">Select your position</option>
+                            <option>Student Affairs Officer</option>
+                            <option>Administrator</option>
+                            <option>Academic Coordinator</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <!-- TERMS -->
+                    <div class="terms">
+                        <label>
+                            <input type="checkbox" id="terms" required>
+                            <span>I agree to the terms and conditions.</span>
+                        </label>
+                    </div>
+
+                    <!-- SUBMIT -->
+                    <button type="submit" class="staff-signup-button">
+                        Submit Registration
+                    </button>
+
+                </form>
+
+                <div class="login-link">
+                    Already have an account?
+                    <a href="login.html">Login</a>
+                </div>
+
+                <div class="divider"></div>
+
+                <p class="footer-text">
+                    © 2026 UNICORE. All rights reserved.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="../JS/staff-signup.js"></script>
+
+</body>
+</html>

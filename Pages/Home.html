@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNICORE | Home</title>
+    <link rel="icon" type="image/jpeg" href="../assets/icons/logo.jpg">
+    <link rel="stylesheet" href="../css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<style>
+    body {
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f8fc;
+    color: #26364a;
+}
+</style>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="home.html" class="logo">
+            <img src="../assets/icons/logo.jpg" alt="UNICORE Logo">
+            <span>UNICORE</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html" class="active"><b>Home</b></a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="schedule.html">My Schedule</a></li>
+            <li><a href="college-guide.html">College Guide</a></li>
+            <li><a href="Doctors&TAs.html">Doctors & TAs</a></li>
+            <li><a href="exams.html">Exams & Announcements</a></li>
+        </ul>
+
+    <div class="user-profile">
+    <div class="avatar" id="studentAvatar">S</div>
+    <span id="navbarStudentName">Student</span>
+</div>
+            <span> <button class="logout-btn" onclick="logout()">Log Out</button></span>
+        </div>
+
+    </nav>
+
+
+    <main class="container">
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                YOUR UNIVERSITY COMPANION
+            </span>
+
+            <h1>
+                Your university life,<br>
+                <span>all in one place.</span>
+            </h1>
+
+            <p>
+                Stay organized, know what's next, and make the most
+                of your university journey with UNICORE.
+            </p>
+
+            <a href="dashboard.html" class="hero-button">
+
+                Explore Your Dashboard
+
+                <span>→</span>
+
+            </a>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <img
+                src="../assets/images/photo_2026-11-29_21-48-49.jpg"
+                alt="University campus"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- DATE SECTION -->
+    <section class="date-section">
+
+        <div>
+
+            <span class="section-small">TODAY</span>
+
+            <h2 id="todayDate">Sunday, November 30</h2>
+
+        </div>
+
+        <div class="clock" id="clock">
+            09:00 AM
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+
+        <!-- LEFT SIDE -->
+        <section class="schedule-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-small">YOUR DAY</span>
+
+                    <h2>Today's Schedule</h2>
+
+                </div>
+
+                <a href="schedule.html" class="view-link">
+                    Full schedule →
+                </a>
+
+            </div>
+
+
+            <div class="schedule-list">
+
+
+                <!-- Lecture 1 -->
+                <div class="schedule-item">
+
+                    <div class="schedule-time">
+
+                        <span>09:00</span>
+
+                        <small>AM</small>
+
+                    </div>
+
+
+                    <div class="timeline">
+
+                        <span class="timeline-dot"></span>
+
+                        <span class="timeline-line"></span>
+
+                    </div>
+
+
+                    <div class="lecture-info">
+
+                        <h3>Data Structures</h3>
+
+                        <p>Dr. Noha Yehia</p>
+
+                        <div class="lecture-details">
+
+                            <span>Lecture</span>
+
+                            <span>Room 204</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Lecture 2 -->
+                <div class="schedule-item">
+
+                    <div class="schedule-time">
+
+                        <span>11:00</span>
+
+                        <small>AM</small>
+
+                    </div>
+
+
+                    <div class="timeline">
+
+                        <span class="timeline-dot"></span>
+
+                        <span class="timeline-line"></span>
+
+                    </div>
+
+
+                    <div class="lecture-info">
+
+                        <h3>Artificial Intelligence</h3>
+
+                        <p>Dr. Ahmed Hagag</p>
+
+                        <div class="lecture-details">
+
+                            <span>Section</span>
+
+                            <span>Room 310</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Lecture 3 -->
+                <div class="schedule-item">
+
+                    <div class="schedule-time">
+
+                        <span>01:00</span>
+
+                        <small>PM</small>
+
+                    </div>
+
+
+                    <div class="timeline">
+
+                        <span class="timeline-dot"></span>
+
+                        <span class="timeline-line last-line"></span>
+
+                    </div>
+
+
+                    <div class="lecture-info">
+
+                        <h3>Databases</h3>
+
+                        <p>Dr. Ghada Muhammad</p>
+
+                        <div class="lecture-details">
+
+                            <span>Lab</span>
+
+                            <span>Lab 2</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE -->
+        <section class="quick-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-small">QUICK ACCESS</span>
+
+                    <h2>Explore UNICORE</h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="quick-links">
+
+
+                <a href="schedule.html" class="quick-link">
+
+                    <div class="quick-icon schedule-icon">
+                        <span>▦</span>
+                    </div>
+
+                    <div class="quick-text">
+
+                        <h3>My Schedule</h3>
+
+                        <p>View your weekly lectures</p>
+
+                    </div>
+
+                    <span class="arrow">→</span>
+
+                </a>
+
+
+                <a href="college-guide.html" class="quick-link">
+
+                    <div class="quick-icon guide-icon">
+                        <span>⌖</span>
+                    </div>
+
+                    <div class="quick-text">
+
+                        <h3>College Guide</h3>
+
+                        <p>Find buildings and rooms</p>
+
+                    </div>
+
+                    <span class="arrow">→</span>
+
+                </a>
+
+
+                <a href="Doctors&TAs.html" class="quick-link">
+
+                    <div class="quick-icon doctors-icon">
+                        <span>♙</span>
+                    </div>
+
+                    <div class="quick-text">
+
+                        <h3>Doctors & TAs</h3>
+
+                        <p>Meet your teaching staff</p>
+
+                    </div>
+
+                    <span class="arrow">→</span>
+
+                </a>
+
+
+                <a href="exams.html" class="quick-link">
+
+                    <div class="quick-icon exams-icon">
+                        <span>▤</span>
+                    </div>
+
+                    <div class="quick-text">
+
+                        <h3>Exams & Announcements</h3>
+
+                        <p>Stay updated with announcements</p>
+
+                    </div>
+
+                    <span class="arrow">→</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- NEWS -->
+    <section class="news-section">
+
+        <div class="section-heading">
+
+            <div>
+
+                <span class="section-small">CAMPUS UPDATES</span>
+
+                <h2>Latest Announcements</h2>
+
+            </div>
+
+            <a href="exams.html#announcements" class="view-link">
+                View all →
+            </a>
+
+        </div>
+
+
+        <div class="news-list">
+
+
+            <a href="exams.html#announcements" class="news-item">
+
+                <div class="news-date">=
+
+                    <span>29</span>
+
+                    <small>NOV</small>
+
+                </div>
+
+                <div class="news-content">
+
+                    <span class="news-category exam-category">
+                        EXAMS
+                    </span>
+
+                    <h3>Final examination schedule has been announced</h3>
+
+                    <p>Check your exam dates and make sure you're prepared.</p>
+
+                </div>
+
+                <span class="news-arrow">→</span>
+
+            </a>
+
+
+            <a href="exams.html#announcements" class="news-item">
+
+                <div class="news-date">
+
+                    <span>27</span>
+
+                    <small>NOV</small>
+
+                </div>
+
+                <div class="news-content">
+
+                    <span class="news-category academic-category">
+                        ACADEMIC
+                    </span>
+
+                    <h3>Updated lecture hall information</h3>
+
+                    <p>Some lectures have been moved to different rooms.</p>
+
+                </div>
+
+                <span class="news-arrow">→</span>
+
+            </a>
+
+
+            <a href="exams.html#announcements" class="news-item">
+
+                <div class="news-date">
+
+                    <span>25</span>
+
+                    <small>NOV</small>
+
+                </div>
+
+                <div class="news-content">
+
+                    <span class="news-category general-category">
+                        GENERAL
+                    </span>
+
+                    <h3>Student registration updates</h3>
+
+                    <p>New updates regarding academic registration.</p>
+
+                </div>
+
+                <span class="news-arrow">→</span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+  
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 UNICORE. All rights reserved.</p>
+        <p>Your university life, organized.</p>
+    </footer>
+
+
+    <script src="../js/main.js"></script>
+    <script type="module" src="../JS/user-profile.js"></script>
+</body>
+
+</html>
