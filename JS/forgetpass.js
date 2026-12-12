@@ -1,5 +1,3 @@
-import emailjs from "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
-
 emailjs.init("1nspLHar_tQAISRN4");
 
 const form = document.getElementById("resetForm");
