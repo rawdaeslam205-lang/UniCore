@@ -1,6 +1,6 @@
 import emailjs from "https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js";
 
-emailjs.init("PUT_YOUR_PUBLIC_KEY_HERE");
+emailjs.init("1nspLHar_tQAISRN4");
 
 const form = document.getElementById("resetForm");
 
@@ -18,7 +18,7 @@ form.addEventListener("submit", async (e) => {
   localStorage.setItem("resetCode", resetCode);
 
   try {
-    await emailjs.send("PUT_YOUR_SERVICE_ID_HERE", "PUT_YOUR_TEMPLATE_ID_HERE", {
+    await emailjs.send("service_xm4r73q", "template_zbjq9gc", {
       to_email: email,
       reset_code: resetCode,
     });
