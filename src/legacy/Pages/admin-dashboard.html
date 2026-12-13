@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNICORE | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="../CSS/admin-dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="../assets/icons/logo.jpg" alt="UNICORE">
+            <span>UNICORE</span>
+        </div>
+
+        <div class="admin-info">
+            <div class="admin-avatar">A</div>
+            <span>Administrator</span>
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+    </nav>
+
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <section class="page-header">
+
+            <div>
+                <span class="welcome-label">ADMINISTRATION</span>
+                <h1>Admin Dashboard</h1>
+                <p>Manage staff registrations and university information.</p>
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span>Total Requests</span>
+                <h2 id="totalRequests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Pending Requests</span>
+                <h2 id="pendingRequests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Approved Requests</span>
+                <h2 id="approvedRequests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Rejected Requests</span>
+                <h2 id="rejectedRequests">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- STAFF REQUESTS -->
+        <section class="requests-section">
+
+            <div class="section-header">
+                <div>
+                    <h2>Staff Registration Requests</h2>
+                    <p>Review and manage staff account applications.</p>
+                </div>
+
+                <button id="refreshBtn" class="refresh-btn">
+                    Refresh
+                </button>
+            </div>
+
+
+            <!-- FILTERS -->
+            <div class="filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="pending">
+                    Pending
+                </button>
+
+                <button class="filter-btn" data-filter="approved">
+                    Approved
+                </button>
+
+                <button class="filter-btn" data-filter="rejected">
+                    Rejected
+                </button>
+
+            </div>
+
+
+            <!-- REQUEST TABLE -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Full Name</th>
+                            <th>Email</th>
+                            <th>Staff ID</th>
+                            <th>Department</th>
+                            <th>Position</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="requestsTable">
+
+                        <tr>
+                            <td colspan="7" class="empty-message">
+                                Loading requests...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            © 2026 UNICORE. All rights reserved.
+        </footer>
+
+    </main>
+
+
+    <script type="module" src="../JS/admin-dashboard.js"></script>
+
+</body>
+</html>

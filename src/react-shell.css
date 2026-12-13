@@ -1,0 +1,4 @@
+/* React mounting layer only. Original UNICORE CSS files are not modified. */
+html, body, #root { min-height: 100%; }
+#legacy-page { min-height: 100vh; }
+.route-error { padding: 3rem; font-family: Arial, sans-serif; }

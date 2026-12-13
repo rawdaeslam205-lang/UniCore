@@ -1,0 +1,757 @@
+/* =========================================
+   UNICORE - MY SCHEDULE
+   College Guide inspired design
+========================================= */
+
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f8fc;
+    color: #26364a;
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body,
+body * {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 0 5.5%;
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    border-bottom: 1px solid #e4ebf4;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo img {
+    width: 38px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.logo span {
+    color: #123b70;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 23px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #71819a;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: #123b70;
+}
+
+.nav-links a.active {
+    color: #123b70;
+    font-weight: 800;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+    font-size: 14px;
+    color: #26364a;
+}
+
+.avatar {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #e8f1fc;
+    color: #24558a;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 17px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.logout-btn {
+    background: #123b70;
+    color: #ffffff;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background: #0b2a50;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: #123b70;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   PAGE CONTAINER
+========================================= */
+
+.schedule-container {
+    width: 88%;
+    max-width: 1290px;
+    margin: 38px auto 60px;
+}
+
+
+/* =========================================
+   PAGE INTRO
+========================================= */
+
+.schedule-intro {
+    background: #ffffff;
+    border: 1px solid #dce7f5;
+    border-radius: 17px;
+
+    padding: 42px 25px;
+    text-align: center;
+
+    box-shadow: 0 7px 22px rgba(29, 66, 110, 0.06);
+
+    margin-bottom: 30px;
+}
+
+.schedule-intro h1 {
+    color: #173e75;
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.schedule-intro p {
+    color: #71839d;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.today-badge {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 9px 17px;
+
+    border-radius: 7px;
+    background: #eaf2fc;
+    color: #174b91;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   MAIN WHITE PANEL
+========================================= */
+
+.schedule-panel {
+    background: #ffffff;
+    border: 1px solid #dce7f5;
+    border-radius: 17px;
+
+    padding: 35px;
+
+    box-shadow: 0 7px 22px rgba(29, 66, 110, 0.06);
+}
+
+.panel-heading {
+    margin-bottom: 25px;
+}
+
+.section-label {
+    display: block;
+    color: #5580b3;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 9px;
+}
+
+.panel-heading h2 {
+    color: #173e75;
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0 0 8px;
+}
+
+.panel-heading p {
+    color: #7789a2;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: #ffffff;
+    border: 1px solid #dce7f5;
+    border-radius: 11px;
+
+    padding: 23px 21px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+
+    box-shadow: 0 5px 15px rgba(28, 64, 105, 0.045);
+    transition: 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-number {
+    color: #173e75;
+    font-size: 29px;
+    font-weight: 800;
+}
+
+.stat-label {
+    color: #74869e;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   FILTER SECTION
+========================================= */
+
+.filter-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+
+    margin-bottom: 25px;
+}
+
+.filter-chips {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chip {
+    padding: 11px 19px;
+
+    border: 1px solid #dce7f5;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #526b89;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.chip:hover {
+    border-color: #174b91;
+    color: #174b91;
+}
+
+.chip.active {
+    background: #153e75;
+    border-color: #153e75;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   CLASS TYPE LEGEND
+========================================= */
+
+.legend {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.badge-lecture {
+    background: #153e75;
+    color: #ffffff;
+}
+
+.badge-section {
+    background: #2879ce;
+    color: #ffffff;
+}
+
+.badge-lab {
+    background: #eaf2fc;
+    color: #174b91;
+}
+
+
+/* =========================================
+   WEEK GRID
+========================================= */
+
+.week-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+    align-items: stretch;
+}
+
+.day-column {
+    min-width: 0;
+    background: #ffffff;
+
+    border: 1px solid #dce7f5;
+    border-radius: 13px;
+
+    padding: 15px;
+
+    box-shadow: 0 5px 15px rgba(28, 64, 105, 0.045);
+
+    min-height: 170px;
+    transition: 0.2s;
+}
+
+.day-column.today {
+    border-color: #2879ce;
+    box-shadow: 0 5px 17px rgba(40, 121, 206, 0.09);
+}
+
+.day-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+
+    color: #173e75;
+    font-size: 13px;
+    font-weight: 800;
+
+    padding-bottom: 13px;
+    border-bottom: 1px solid #e2eaf4;
+}
+
+
+/* =========================================
+   EVENT CARDS
+========================================= */
+
+.event-card {
+    margin-top: 10px;
+    padding: 12px;
+
+    border-radius: 10px;
+
+    background: #f5f8fc;
+    border-left: 4px solid #dce7f5;
+
+    transition: 0.2s;
+    min-width: 0;
+}
+
+.event-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 13px rgba(28, 64, 105, 0.08);
+}
+
+.event-card.event-lecture {
+    border-left-color: #153e75;
+    background: #eaf2fc;
+}
+
+.event-card.event-section {
+    border-left-color: #2879ce;
+    background: #f5f8fc;
+}
+
+.event-card.event-lab {
+    border-left-color: #19a45b;
+    background: #f5f8fc;
+}
+
+.event-time {
+    color: #173e75;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.6;
+}
+
+.event-course {
+    color: #26364a;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin: 7px 0;
+    overflow-wrap: anywhere;
+}
+
+.event-meta {
+    color: #71839d;
+    font-size: 11px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.event-card .badge {
+    margin-top: 8px;
+    text-transform: capitalize;
+    font-size: 10px;
+    padding: 7px 11px;
+}
+
+
+/* =========================================
+   SINGLE DAY VIEW
+========================================= */
+
+.hidden {
+    display: none !important;
+}
+
+.day-view {
+    background: #ffffff;
+    border: 1px solid #dce7f5;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.day-view h2 {
+    color: #173e75;
+    font-size: 21px;
+    margin: 0 0 20px;
+}
+
+.day-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.day-list-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 16px;
+
+    border: 1px solid #dce7f5;
+    border-radius: 10px;
+
+    border-left: 4px solid #dce7f5;
+    background: #ffffff;
+
+    transition: 0.2s;
+}
+
+.day-list-item:hover {
+    box-shadow: 0 5px 15px rgba(28, 64, 105, 0.07);
+}
+
+.day-list-item.event-lecture {
+    border-left-color: #153e75;
+}
+
+.day-list-item.event-section {
+    border-left-color: #2879ce;
+}
+
+.day-list-item.event-lab {
+    border-left-color: #19a45b;
+}
+
+.day-list-time {
+    display: flex;
+    flex-direction: column;
+    min-width: 110px;
+
+    color: #173e75;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.day-list-time span {
+    color: #71839d;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.day-list-info {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* =========================================
+   EMPTY DAY
+========================================= */
+
+.empty-day {
+    margin-top: 15px;
+    padding: 20px 10px;
+
+    color: #8192a8;
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    margin-top: 35px;
+    padding: 27px 20px;
+
+    text-align: center;
+
+    border-top: 1px solid #e1eaf4;
+    background: #ffffff;
+}
+
+.footer p {
+    margin: 5px 0;
+    color: #8292a7;
+    font-size: 12px;
+}
+
+.footer strong {
+    color: #173e75;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .navbar {
+        padding: 0 3%;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .week-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 14px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+        order: 2;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        order: 5;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        padding: 7px 0;
+    }
+
+    .user-profile {
+        margin-left: auto;
+    }
+
+    .week-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .schedule-container {
+        width: 92%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .schedule-container {
+        width: 93%;
+        margin-top: 22px;
+    }
+
+    .schedule-intro {
+        padding: 30px 17px;
+    }
+
+    .schedule-intro h1 {
+        font-size: 27px;
+    }
+
+    .schedule-intro p {
+        font-size: 13px;
+    }
+
+    .schedule-panel {
+        padding: 22px 15px;
+    }
+
+    .panel-heading h2 {
+        font-size: 21px;
+    }
+
+    .stats-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 17px;
+    }
+
+    .filter-section {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .week-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .day-list-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .user-profile {
+        display: none;
+    }
+
+    .logout-btn {
+        padding: 10px 14px;
+    }
+
+    .chip {
+        padding: 9px 13px;
+    }
+
+}
+body {
+    margin: 0;
+    background: #f5f8fc;
+    color: #26364a;
+    font-family: 'Poppins', sans-serif;
+}

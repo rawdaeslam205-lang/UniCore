@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNICORE | Dashboard</title>
+    <link rel="icon" type="image/jpeg" href="../assets/icons/logo.jpg">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="home.html" class="logo">
+            <img src="../assets/icons/logo.jpg" alt="UNICORE Logo">
+            <span>UNICORE</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="dashboard.html" class="active"><b>Dashboard</b></a></li>
+            <li><a href="schedule.html">My Schedule</a></li>
+            <li><a href="college-guide.html">College Guide</a></li>
+            <li><a href="Doctors&TAs.html">Doctors & TAs</a></li>
+            <li><a href="exams.html">Exams & Announcements</a></li>
+        </ul>
+
+        <div class="navbar-user-section">
+
+    <div class="user-profile">
+        <div class="avatar" id="studentAvatar">S</div>
+        <span id="navbarStudentName">Student</span>
+    </div>
+
+    <button class="logout-btn" onclick="logout()">
+        Log Out
+    </button>
+
+</div>
+
+    </nav>
+
+
+    <main class="container">
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+
+    <div class="welcome-text">
+        <p class="welcome-label">STUDENT DASHBOARD</p>
+
+        <h1>Welcome back ,<span id="studentName">Student</span>!</h1>
+
+        <p>
+            Here's what's happening with your academic journey today.
+        </p>
+
+        <div class="semester-info">
+            <span>Second Year</span>
+            <span>•</span>
+            <span>First Semester</span>
+            <span>•</span>
+            <span>2026 / 2027</span>
+        </div>
+    </div>
+
+    <div class="student-avatar">
+    <div class="avatar-head"></div>
+    <div class="avatar-body"></div>
+</div>
+</section>
+        <!-- OVERVIEW -->
+        <section class="overview-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-title">YOUR ACADEMIC OVERVIEW</p>
+                    <h2>At a Glance</h2>
+                </div>
+            </div>
+
+            <div class="overview-grid">
+
+                <div class="overview-card">
+                    <div class="overview-icon blue-icon">▤</div>
+                    <div>
+                        <p>Total Courses</p>
+                        <h3>6</h3>
+                        <span>Enrolled this semester</span>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon purple-icon">◷</div>
+                    <div>
+                        <p>Weekly Lectures</p>
+                        <h3>18</h3>
+                        <span>Lectures and sections</span>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon green-icon">✓</div>
+                    <div>
+                        <p>Completed Tasks</p>
+                        <h3>12</h3>
+                        <span>Keep up the good work</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAIN CONTENT -->
+        <section class="main-layout">
+
+            <div class="left-content">
+
+                <!-- COURSES -->
+                <section class="courses-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="small-title">LEARNING PROGRESS</p>
+                            <h2>My Courses</h2>
+                        </div>
+
+                        <!-- <a href="schedule.html" class="view-link">View All →</a> -->
+                    </div>
+
+
+                    <div class="courses-grid">
+
+                        <article class="course-card">
+                            <div class="course-top">
+                                <span class="course-icon">C++</span>
+                                <span class="course-tag">Programming</span>
+                            </div>
+
+                            <h3>Object Oriented Programming</h3>
+                            <p class="course-code">CS201</p>
+
+                            <div class="progress-area">
+                                <div class="progress-info">
+                                    <span>Progress</span>
+                                    <strong>75%</strong>
+                                </div>
+
+                                <div class="progress-bar">
+                                    <div style="width:75%"></div>
+                                </div>
+                            </div>
+                        </article>
+
+
+                        <article class="course-card">
+                            <div class="course-top">
+                                <span class="course-icon">CN</span>
+                                <span class="course-tag">Computer Networks</span>
+                            </div>
+
+                            <h3>Computer Networks</h3>
+                            <p class="course-code">CS202</p>
+
+                            <div class="progress-area">
+                                <div class="progress-info">
+                                    <span>Progress</span>
+                                    <strong>60%</strong>
+                                </div>
+
+                                <div class="progress-bar">
+                                    <div style="width:60%"></div>
+                                </div>
+                            </div>
+                        </article>
+
+
+                        <article class="course-card">
+                            <div class="course-top">
+                                <span class="course-icon">DB</span>
+                                <span class="course-tag">Databases</span>
+                            </div>
+
+                            <h3>Databases</h3>
+                            <p class="course-code">CS204</p>
+
+                            <div class="progress-area">
+                                <div class="progress-info">
+                                    <span>Progress</span>
+                                    <strong>85%</strong>
+                                </div>
+
+                                <div class="progress-bar">
+                                    <div style="width:85%"></div>
+                                </div>
+                            </div>
+                        </article>
+
+
+                        <article class="course-card">
+                            <div class="course-top">
+                                <span class="course-icon">CL</span>
+                                <span class="course-tag">Calculus</span>
+                            </div>
+
+                            <h3>Calculus</h3>
+                            <p class="course-code">MA202</p>
+
+                            <div class="progress-area">
+                                <div class="progress-info">
+                                    <span>Progress</span>
+                                    <strong>45%</strong>
+                                </div>
+
+                                <div class="progress-bar">
+                                    <div style="width:45%"></div>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- TIMETABLE -->
+                <section class="timetable-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="small-title">YOUR WEEKLY PLAN</p>
+                            <h2>Class Timetable</h2>
+                        </div>
+
+                        <a href="schedule.html" class="view-link">
+                            Full Schedule →
+                        </a>
+                    </div>
+
+
+                    <div class="day-selector">
+
+                        <button class="day-btn active" data-day="Monday">Mon</button>
+                        <button class="day-btn" data-day="Tuesday">Tue</button>
+                        <button class="day-btn" data-day="Wednesday">Wed</button>
+                        <button class="day-btn" data-day="Thursday">Thu</button>
+                        <button class="day-btn" data-day="Sunday">Sun</button>
+
+                    </div>
+
+
+                    <div class="table-wrapper">
+
+                        <table class="timetable">
+
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Subject</th>
+                                    <th>Lecturer / TA</th>
+                                    <th>Room</th>
+                                    <th>Type</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="timetableBody">
+
+                                <!-- MONDAY -->
+                                <tr data-day="Monday">
+                                    <td>09:00 - 11:00</td>
+                                    <td>Databases</td>
+                                    <td>Dr. Ghada Muhammad</td>
+                                    <td>Lab 3</td>
+                                    <td><span class="type lecture">Lecture</span></td>
+                                </tr>
+
+                                <tr data-day="Monday">
+                                    <td>11:00 - 01:00</td>
+                                    <td>Data Structures</td>
+                                    <td>Dr. Noha Yehia</td>
+                                    <td>Room 204</td>
+                                    <td><span class="type section">Lecture</span></td>
+                                </tr>
+
+                                <!-- TUESDAY -->
+                                <tr data-day="Tuesday">
+                                    <td>09:00 - 11:00</td>
+                                    <td>Artificial Intelligence</td>
+                                    <td>Dr. Ahmed Hagag</td>
+                                    <td>Room 310</td>
+                                    <td><span class="type lecture">Lecture</span></td>
+                                </tr>
+
+                                <tr data-day="Tuesday">
+                                    <td>12:00 - 02:00</td>
+                                    <td>Calculus</td>
+                                    <td>Dr. Muhammad Youssef</td>
+                                    <td>Lab 2</td>
+                                    <td><span class="type lab">Lecture</span></td>
+                                </tr>
+
+                                <!-- WEDNESDAY -->
+                                <tr data-day="Wednesday">
+                                    <td>10:00 - 12:00</td>
+                                    <td>Software Engineering</td>
+                                    <td>Dr. Amira Muhammad</td>
+                                    <td>Room 301</td>
+                                    <td><span class="type lecture">Lecture</span></td>
+                                </tr>
+
+                                <tr data-day="Wednesday">
+                                    <td>12:00 - 02:00</td>
+                                    <td>Statistics</td>
+                                    <td>Dr. Mona</td>
+                                    <td>Room 202</td>
+                                    <td><span class="type section">Lecture</span></td>
+                                </tr>
+
+                                <!-- THURSDAY -->
+                                <tr data-day="Thursday">
+                                    <td>09:00 - 11:00</td>
+                                    <td>Computer Networks</td>
+                                    <td>Dr. Doaa Saleh</td>
+                                    <td>Lab 1</td>
+                                    <td><span class="type lab">Lecture</span></td>
+                                </tr>
+
+                                <tr data-day="Thursday">
+                                    <td>11:00 - 01:00</td>
+                                    <td>DataBases Workshop</td>
+                                    <td>Eng. Sara Mahmoud</td>
+                                    <td>Room 204</td>
+                                    <td><span class="type lecture">Section</span></td>
+                                </tr>
+
+                                <!-- SUNDAY -->
+                                <tr data-day="Sunday">
+                                    <td>10:00 - 12:00</td>
+                                    <td>OOP Workshop</td>
+                                    <td>Eng. Karim Mostafa</td>
+                                    <td>Room 105</td>
+                                    <td><span class="type section">Section</span></td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                        <p id="emptyMessage" class="empty-message">
+                            No classes scheduled for this day.
+                        </p>
+
+                    </div>
+
+
+                    <div class="table-footer">
+                        <span id="classCount">2 Classes</span>
+                        <span>Sample timetable data</span>
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- RIGHT SIDEBAR -->
+            <aside class="right-content">
+
+                <!-- ANNOUNCEMENTS -->
+                <section class="side-box">
+
+                    <div class="side-heading">
+                        <h2>Announcements</h2>
+                        <a href="exams.html#announcements">See all</a>
+                    </div>
+
+                    <div class="announcement-item">
+                        <span class="announcement-dot blue-dot"></span>
+
+                        <div>
+                            <span class="announcement-date">DEC 05, 2026</span>
+                            <h3>Midterm Exam Schedule</h3>
+                            <p>The updated exam schedule is now available.</p>
+                        </div>
+                    </div>
+
+                    <div class="announcement-item">
+                        <span class="announcement-dot purple-dot"></span>
+
+                        <div>
+                            <span class="announcement-date">DEC 03, 2026</span>
+                            <h3>Registration Reminder</h3>
+                            <p>Check your registered courses before the deadline.</p>
+                        </div>
+                    </div>
+
+                    <div class="announcement-item">
+                        <span class="announcement-dot green-dot"></span>
+
+                        <div>
+                            <span class="announcement-date">DEC 01, 2026</span>
+                            <h3>University Event</h3>
+                            <p>Join the upcoming student activities.</p>
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!-- ACADEMIC INFORMATION -->
+                <section class="side-box academic-box">
+
+                    <div class="side-heading">
+                        <h2>Academic Information</h2>
+                    </div>
+
+                    <div class="academic-row">
+                        <span>University</span>
+                        <strong>Benha University</strong>
+                    </div>
+
+                    <div class="academic-row">
+                        <span>Faculty</span>
+                        <strong>Computer Science & Artificial Intelligence</strong>
+                    </div>
+
+                    <div class="academic-row">
+                        <span>Academic Year</span>
+                        <strong>Second Year</strong>
+                    </div>
+
+                    <div class="academic-row">
+                        <span>Semester</span>
+                        <strong>First Semester</strong>
+                    </div>
+
+                    <a href="college-guide.html" class="academic-link">
+                        Explore College Guide →
+                    </a>
+
+                </section>
+
+
+                <!-- QUICK ACCESS -->
+                <section class="side-box quick-box">
+
+                    <div class="side-heading">
+                        <h2>Quick Access</h2>
+                    </div>
+
+                    <a href="schedule.html" class="quick-link">
+                        <span>▤</span>
+                        My Schedule
+                        <b>→</b>
+                    </a>
+
+                    <a href="exams.html" class="quick-link">
+                        <span>✎</span>
+                        Exams & Announcements
+                        <b>→</b>
+                    </a>
+
+                    <a href="Doctors&TAs.html" class="quick-link">
+                        <span>♙</span>
+                        Doctors & TAs
+                        <b>→</b>
+                    </a>
+
+                </section>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 UNICORE. All rights reserved.</p>
+        <p>Your university life, organized.</p>
+    </footer>
+
+
+    <script type="module" src="../js/dashboard.js"></script>
+
+</body>
+</html>
