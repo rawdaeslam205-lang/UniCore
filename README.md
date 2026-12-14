@@ -243,11 +243,12 @@ Team Leader: Rawda Eslam
 | Rawan Ahmed     | Doctors & TAs Page, Displaying doctors'   |
 |                 | and teaching assistants' information.     |
 ----------------------------------------------------------------
-| Mariem Nasser   | Team member of the UNICORE development    |
-|                 | team. No specific page assignment is      |
-|                 | claimed for Mariem Nasser in this file.   |
+| Mariem Nasser   | Schedule Page, displaying academic       |
+|                 | schedules and related course information. |
 ----------------------------------------------------------------
-| Bassant Hamdy   | College Guide Page, Schedule Page.        |
+| Bassant Hamdy   | College Guide Page, helping students      |
+|                 | identify and locate facilities inside     |
+|                 | the faculty.                              |
 ----------------------------------------------------------------
 | Khalid Elnagar  | Exams Page, Announcements Page.           |
 ----------------------------------------------------------------
