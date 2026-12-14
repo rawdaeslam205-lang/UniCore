@@ -250,7 +250,8 @@ Team Leader: Rawda Eslam
 |                 | identify and locate facilities inside     |
 |                 | the faculty.                              |
 ----------------------------------------------------------------
-| Khalid Elnagar  | Exams Page, Announcements Page.           |
+| Khalid Elnagar  | Developed the Exams Page to display examination information and help students organize their exam schedules. |
+| | Developed the Announcements Page to display important university news, updates, and notifications. |
 ----------------------------------------------------------------
 
 ================================================================
